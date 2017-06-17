@@ -44,7 +44,7 @@ This section is to adjust middleware embedding resources into core application
 
 ### System read-only settings
 
-| Field| Description | Default value |
+| Field| Description | Example |
 | --------- | ----------- | ----------- |
 | WebRootPath | Path to the web root directory | '/root/blogifier/wwwroot' |
 | ContentRootPath | Path to blogifier web content | `/root/blogifier` |
