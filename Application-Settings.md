@@ -46,7 +46,7 @@ This section is to adjust middleware embedding resources into core application
 
 | Field| Description | Example |
 | --------- | ----------- | ----------- |
-| WebRootPath | Path to the web root directory | '/root/blogifier/wwwroot' |
+| WebRootPath | Path to the web root directory | `/root/blogifier/wwwroot' |
 | ContentRootPath | Path to blogifier web content | `/root/blogifier` |
 | Version | Blogifier.Core application version | `0.5.0` |
 | OSDescription | Operating system | `Linux 4.4.0-79-generic #100-Ubuntu SMP Wed May 17 19:58:14 UTC 2017` |
