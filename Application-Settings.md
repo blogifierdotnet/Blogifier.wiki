@@ -12,6 +12,7 @@ Application settings only displayed in the administration panel for site adminis
 
 | Field| Description | Default value |
 | --------- | ----------- | ----------- |
+| SingleBlog | Lock down blog-level settings, only admin can set blog logo, theme, title etc | false |
 | EnableLogging | To enable application logging (need to pass logger from parent application to Blogifier in startup) | `false` |
 | UseInMemoryDatabase | To use in-memory database instead of real database provider | `false` |
 | ConnectionString | Database connection string | `Server=.\SQLEXPRESS;Database=Blogifier;Trusted_Connection=True` |
