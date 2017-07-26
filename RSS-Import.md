@@ -2,8 +2,7 @@ Allows to import posts and resources (images, file attachments) from specified R
 
 | Field| Description |
 | --------- | ----------- |
-| RSS Url | RSS feed, for example: `http://feeds.feedburner.com/me` or `http://me.com/rss` |
-| Domain Url | Optional, to help resolve relative paths. For example `me.com` |
-| Sub Folder | Optional, to help resolve paths when blog in sub folder. For example `blog` |
+| RSS Url | RSS feed, can be web URL or file path. For example: `http://site.com/rss` or `c:\files\rss.xml` |
+| Domain | Optional, helps to resolve relative paths. For example `http://site.com/blog` |
 | Import Images | Download post images to your blog |
 | Import Attachments | Download file attachments to your blog|
