@@ -13,7 +13,7 @@ This option works for most blogs that expose posts over standard RSS feed
 For example, I can go to http://rtur.net/blog/syndication.axd?maxitems=1000 in Chrome browser and, when page loaded, right-click and save as "MyBlog.xml" to local "c:" drive.
 
 ### Load feed into Blogifier
-In the Blogifier admin panel, go to settings/import RSS. Enter "c:\MyBlog.xml" as RSS URL and click "Import". All your posts should be loaded into Blogifier.
+In the Blogifier admin panel, go to settings -> advanced -> import RSS. Enter "c:\MyBlog.xml" as RSS URL and click "Import". All your posts should be loaded into Blogifier.
 
 Note that you can also skip step #1 and just enter "http://rtur.net/blog/syndication.axd?maxitems=1000" as RSS URL in the import form, but if you have large number of posts it can take some time to process and having feed locally makes it faster and prevents connection time out.
 
