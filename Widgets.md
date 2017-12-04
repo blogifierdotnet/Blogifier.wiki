@@ -58,7 +58,7 @@ namespace Blogifier.Widgets
 10. Run application and navigate to Admin -> Packages. You should see `Hello` widget listed and clicking `Info` icon show basic information.
 
 ## Displaying widget on the page
-To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and irst add this directive:
+To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and first add this directive:
 ```
 @inject IComponentHelper helper
 ```
