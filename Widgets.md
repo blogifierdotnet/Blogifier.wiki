@@ -58,7 +58,7 @@ namespace Blogifier.Widgets
 10. Run application and navigate to Admin -> Packages. You should see `Hello` widget listed and clicking `Info` icon show basic information.
 
 ## Displaying widget on the page
-To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and add first add this directive:
+To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and irst add this directive:
 ```
 @inject IComponentHelper helper
 ```
@@ -66,4 +66,4 @@ Then, where you want widget to display, invoke it with this code:
 ```
 @await helper.InvokeAsync(Component, "Hello")
 ```
-Reload page and you should see `HELLO WORLD` text displayed.
+Reload page and you should see `HELLO WORLD` text displayed. You could also use standard invoke syntax (`Component.InvokeAsync`) but using Blogifier helper will add error handling around this call and allow enable/disable widget from admin panel.
