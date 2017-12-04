@@ -56,7 +56,9 @@ namespace Blogifier.Widgets
 ```
 9. Compile and build solution, then copy resulting `Hello.dll` from project's `bin/Debug/netcoreapp2.0` to similar application (`Blogifier.Web`) output folder.
 10. Run application and navigate to Admin -> Packages. You should see `Hello` widget listed and clicking `Info` icon show basic information.
-11. To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and add first add this directive:
+
+## Displaying widget on the page
+To display widget output in the blog, open your theme's default view, for example `Blogifier.Web/Views/Blogifier/Themes/OneFour/Index.cshtml` and add first add this directive:
 ```
 @inject IComponentHelper helper
 ```
