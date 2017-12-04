@@ -54,7 +54,7 @@ namespace Blogifier.Widgets
     HELLO WORLD!
 </div>
 ```
-9. Compile and build solution, then copy resulting `Hello.dll` from project's `bin/Debug/netcoreapp2.0` to similar application (`Blogifier.Web`) output folder.
+9. Compile and build solution, then copy resulting `Hello.dll` from project's `bin/Debug/netcoreapp2.0` to application (`Blogifier.Web/bin/Debug/netcoreapp2.0`) output folder.
 10. Run application and navigate to Admin -> Packages. You should see `Hello` widget listed and clicking `Info` icon show basic information.
 
 ## Displaying widget on the page
