@@ -23,3 +23,4 @@ Global application settings can be overwritten in the `appsettings.json` file. F
 | BlogThemesFolder | Blog themes location | `Views/Blogifier/Themes` |
 | ProfileAvatar | Avatar image | `/embedded/lib/img/avatar.jpg` |
 | PkgSettingsLayout | Common layout for widget settings | `~/Views/Blogifier/Admin/_Layout/_PackagesSettings.cshtml` |
+| SupportedStorageFiles | File types allowed for upload to data storage | zip,txt,mp3,mp4,pdf,doc,docx,xls,xlsx,xml |
