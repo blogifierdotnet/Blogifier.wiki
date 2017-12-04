@@ -47,7 +47,7 @@ namespace Blogifier.Widgets
 }
 ```
 6. Right-click project in solution explorer, create new folder. Repeat to create this structure: `Views/Shared/Components/Hello`. This is the default location where ASP.NET is looking for component views.
-7. Visual Studio will freak out if we try to add view in class library, so we simply copy any `.cshtml` page into `Hello` folder and rename it to `Defautl.cshtml`.
+7. Visual Studio will freak out if we try to add view in class library, so we simply copy any `.cshtml` page into `Hello` folder and rename it to `Default.cshtml`.
 8. Add HTML content to newly created view, for example:
 ```
 <div>
