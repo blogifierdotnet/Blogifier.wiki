@@ -30,7 +30,7 @@ options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection"));
 ## Using other databases
 It is possible to use any Entity Framework compatible database (PostrgreSQL, MySQL etc). For this, you would need to install EF provider for specific 3rd party database and follow their instructions.
 
-For example, to use PostgreSql:
+### For example, to use PostgreSql
 
 Install packages
 ```
