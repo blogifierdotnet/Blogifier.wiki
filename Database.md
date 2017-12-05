@@ -29,3 +29,21 @@ options.UseSqlServer(Configuration.GetConnectionString("DefaultConnection"));
 
 ## Using other databases
 It is possible to use any Entity Framework compatible database (PostrgreSQL, MySQL etc). For this, you would need to install EF provider for specific 3rd party database and follow their instructions.
+
+For example, to use PostgreSql:
+
+Install packages
+```
+<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="2.0.0" />
+<PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL.Design" Version="1.1.1" />
+```
+
+Modify connection string
+```
+"DefaultConnection": "User ID=appuser;Password=YourPwd;Host=localhost;Port=5432;Database=Blogifier;Pooling=true;"
+```
+
+Use PostgreSql in startup
+```
+options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection"));
+```
