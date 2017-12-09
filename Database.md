@@ -47,3 +47,11 @@ Use PostgreSql in startup
 ```
 options.UseNpgsql(Configuration.GetConnectionString("DefaultConnection"));
 ```
+
+## Manually generate SQL scripts
+To manually generate provider specific SQL script, in Visual Studio go to Tools -> Nuget Package Manager -> Package Manager Console and run these commands
+
+```
+Script-Migration -from 0 -c ApplicationDbContext
+Script-Migration -from 0 -c BlogifierDbContext
+```
