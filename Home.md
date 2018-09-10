@@ -1,1 +1,1 @@
-Welcome to the Blogifier.Core wiki!
+All Blogifier documentation can be found under /docs directory. 
