@@ -1,1 +1,1 @@
-Blogifier documentation can be found under /docs directory.
+Blogifier documentation can be found under [/docs](https://github.com/blogifierdotnet/Blogifier/tree/master/docs) directory.
